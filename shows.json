@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-23",
+  "updated": "2026-12-25",
   "shows": [
     {
       "date": "2026-10-21",
@@ -23,6 +23,18 @@
       "address": "1624 Buena Vista St.",
       "city": "San Antonio, TX",
       "tickets": "https://bfrproductions.com/comedy"
+    },
+    {
+      "date": "2027-01-22",
+      "time": "20:00",
+      "doors": "19:00",
+      "utc_offset": "-06:00",
+      "title": "Mario SuperStar Salazar Live at Kiko's Comedy Night",
+      "presenter": "That Dude Talks",
+      "venue": "Kiko's Mexican Food Restaurant & Cantina",
+      "address": "5514 Everhart Rd.",
+      "city": "Corpus Christi, TX",
+      "tickets": "https://www.eventbrite.com/e/mario-superstar-salazar-live-at-kikos-comedy-night-tickets-2007906045032"
     }
   ]
 }
