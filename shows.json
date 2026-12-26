@@ -35,6 +35,16 @@
       "address": "5514 Everhart Rd.",
       "city": "Corpus Christi, TX",
       "tickets": "https://www.eventbrite.com/e/mario-superstar-salazar-live-at-kikos-comedy-night-tickets-2007906045032"
+    },
+    {
+      "date": "2027-02-25",
+      "time": "20:00",
+      "doors": "19:00",
+      "utc_offset": "-06:00",
+      "title": "Tejano Comedy 6",
+      "venue": "Tejano's Bar",
+      "address": "7568 Old Hwy. 77",
+      "city": "Olmito, TX"
     }
   ]
 }
