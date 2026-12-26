@@ -37,6 +37,15 @@
       "tickets": "https://www.eventbrite.com/e/mario-superstar-salazar-live-at-kikos-comedy-night-tickets-2007906045032"
     },
     {
+      "date": "2027-01-23",
+      "time": "20:30",
+      "utc_offset": "-06:00",
+      "title": "Mario SuperStar Salazar at Hyena's Comedy Nightclub",
+      "venue": "Hyena's Comedy Nightclub, Red Room",
+      "city": "Fort Worth, TX",
+      "tickets": "https://www.hyenascomedynightclub.com/red-room"
+    },
+    {
       "date": "2027-02-25",
       "time": "20:00",
       "doors": "19:00",
