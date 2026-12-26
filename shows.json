@@ -66,6 +66,18 @@
       "address": "5514 Everhart Rd.",
       "city": "Corpus Christi, TX",
       "tickets": "https://www.eventbrite.com/e/la-mala-tour-tickets-2004850625189"
+    },
+    {
+      "date": "2027-02-20",
+      "time": "19:00",
+      "doors": "18:00",
+      "utc_offset": "-06:00",
+      "title": "La Mala Tour with Jose Not Juan at Kiko's Comedy Night",
+      "presenter": "That Dude Talks",
+      "venue": "Kiko's Mexican Food Restaurant & Cantina",
+      "address": "5514 Everhart Rd.",
+      "city": "Corpus Christi, TX",
+      "tickets": "https://www.eventbrite.com/e/la-mala-tour-tickets-2004850743543"
     }
   ]
 }
