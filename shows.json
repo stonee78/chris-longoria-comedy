@@ -78,6 +78,16 @@
       "address": "5514 Everhart Rd.",
       "city": "Corpus Christi, TX",
       "tickets": "https://www.eventbrite.com/e/la-mala-tour-tickets-2004850743543"
+    },
+    {
+      "date": "2027-03-16",
+      "time": "19:30",
+      "utc_offset": "-05:00",
+      "title": "Padre After Dark (Free Show)",
+      "presenter": "Corpus Christi Comedy",
+      "venue": "Hometown Seafood Company",
+      "address": "14254 S. Padre Island Dr.",
+      "city": "Corpus Christi, TX"
     }
   ]
 }
